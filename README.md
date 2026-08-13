@@ -144,7 +144,7 @@ My role combined product concept development, interaction design, AI-assisted pr
 - Defined Memory Lane as an **AI memory companion rather than an AI tour guide**.
 - Proposed **Whisper Mode**, turning the constraint of a quiet museum environment into a distinctive interaction concept.
 - Translated the concept into a focused feature set: object-linked reflections, favourites, an AI-generated Museum Wrapped and a post-visit takeaway.
-- Wrote and iterated a product prompt in **Lovable** to generate the first UI reference, including early capture and Museum Wrapped concepts.
+- Co-created a product prompt in **Lovable** to generate the first UI reference, including early capture and Museum Wrapped concepts.
 - Reviewed the evolving prototype and identified interaction requirements and issues, including object-level favourites, whisper guidance, language consistency, typography and the ability to finish a visit without leaving a voice note.
 - Participated in visitor interviews and translated feedback into design implications, particularly optional voice input, QR-based transfer and reduced emphasis on social sharing.
 - Helped maintain a realistic hackathon scope by prioritising a complete core journey over additional modes, continuous recording, location tracking or a free-form chatbot.
@@ -169,19 +169,17 @@ Several ideas were deliberately excluded from the prototype:
 | Accounts and visit history | Required identity and long-term data storage without supporting the core experience |
 | Full indoor positioning | The prototype only needed to communicate the journey convincingly |
 
-This reduction was an important product decision: the team chose to develop the memory loop—capture, connect and return—rather than continuously add features.
-
 ## Outcome and reflection
 
 The final presentation combined a three-minute product story with a live prototype demonstration. Mentor feedback highlighted Whisper Mode as a niche idea that gave the project a distinct identity.
 
 The most important lesson was that AI did not need to explain more. Its more meaningful role was to notice connections across small, unstructured fragments and return them to the visitor in a form that still felt like their own experience.
 
-If the project continued, the next priority would be usability and privacy testing with a broader visitor group—especially whether speaking feels natural in real galleries, how much AI interpretation still feels authentic, and whether the resulting recap remains valuable after the initial novelty fades.
+If the project continued, the next priority would be usability and privacy testing with a broader visitor group, how much AI interpretation still feels authentic, and whether the resulting recap remains valuable after the initial novelty fades.
 
 ## Final pitch
 
-The final presentation focused on the story behind the product: visitors can keep their photographs while losing the thoughts that made the visit meaningful.
+The final presentation focused on the story behind the product: 
 
 [View the final team pitch deck](assets/pitch/memory-lane-pitch-deck.pdf)
 
