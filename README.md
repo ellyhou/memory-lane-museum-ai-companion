@@ -65,7 +65,7 @@ Visitors first learn what the feature does, what data is processed, and can cont
 
 Each reflection is connected to the object in front of the visitor. They can speak softly or use text input.
 
-<img src="assets/prototype/04-whisper-mode.png" width="420" alt="Whisper Mode recording a reflection about a museum object">
+<img src="assets/prototype/whisper.png" width="420" alt="Whisper Mode recording a reflection about a museum object">
 
 ### 3. Rediscover the visit in their own words
 
